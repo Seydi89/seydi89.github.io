@@ -114,9 +114,9 @@
               <div class="project-content">
                 <p>
                   A pilot study on whether topological data analysis can detect when one LLM worker keeps drifting from a requirement under a shared reviewer.
-                  It started with magnitude profiles, Dowker complexes and zigzag persistent homology on multi-agent conversations, and grew to include tracing review comments through the reasoning or code, auditing feedback in ChatDev traces and running live coding calibrations.
+                  It started with magnitude profiles, Dowker complexes and zigzag persistent homology on multi-agent conversations, and grew to include tracing review comments through the reasoning or code, auditing feedback in traces and running live coding calibrations.
                   The topological measures did pick up some patterns, but on a minimal budget those patterns weren't solely specific to drift.
-                  Whether the patterns become specific to drift on harder tasks remains open.
+                  Whether they can single out drift on harder, more realistic tasks remains open.
                 </p>
 
                 <p class="project-links">
@@ -154,13 +154,13 @@
               </div>
             </article>
             <article>
-              <h3>Trajectory aware diverse memory selection</h3>
+              <h3>Metric space magnitude for conversational memory selection</h3>
               <div class="project-content">
                 <p>
-                  Explored whether metric space magnitude can help select diverse, relevant memories as a conversation evolves. 
-                  Across the benchmarks tested, it offered no consistent advantage over relevance-only selection or MMR. 
-                  The results suggest that covering the information needed to answer a question may matter more than increasing geometric diversity.
-                  Whether this holds in more realistic conversational settings remains an open question.
+                  Explored whether metric space magnitude can help select diverse, relevant memories within a token budget as a conversation evolves.
+                  Magnitude did make the selected memories more diverse, but more diverse turned out not to mean more useful. It sometimes dropped important memories in favour of ones that were simply farther apart.
+                  Across the benchmarks tested, it offered no consistent advantage over relevance-only selection or MMR, and tracking how magnitude changed over the conversation added no valuable information.
+                  The benchmarks were few and fairly structured, so whether this holds for real memory stores, with repetition, updates and conflicting information, remains an open question.
                 </p>
 
                 <p class="project-links">
