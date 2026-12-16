@@ -83,7 +83,6 @@
           </p>
           <p>
             After many years in industry, I returned to academia to pursue an MSc in Artificial Intelligence at the University of Zurich. 
-            I'm excited to bring these perspectives together to build AI systems that shine in the real world.
           </p>
           <p class="note">
             I don't fit neatly into one professional box, and I see that as one of my greatest strengths. My focus has been on optimizing processes, performance, and products; aligning teams and strategy; and making systems observable, traceable, and continuously improvable.
@@ -110,11 +109,22 @@
           <h2 id="work-title">Selected work in AI</h2>
           <div class="work-list">
             <article>
-              <h3>Detecting drift in multi-agent systems (Ongoing)</h3>
+              <h3>Testing topological drift signals in multi-agent LLM workflows</h3>
 
               <div class="project-content">
                 <p>
-                  Investigating whether geometric and topological patterns in multi-agent LLM conversations can provide early warning for persistent errors or unproductive behaviour.
+                  A pilot study on whether topological data analysis can detect when one LLM worker keeps drifting from a requirement under a shared reviewer.
+                  It started with magnitude profiles, Dowker complexes and zigzag persistent homology on multi-agent conversations, and grew to include tracing review comments through the reasoning or code, auditing feedback in ChatDev traces and running live coding calibrations.
+                  The topological measures did pick up some patterns, but on a minimal budget those patterns weren't solely specific to drift.
+                  Whether the patterns become specific to drift on harder tasks remains open.
+                </p>
+
+                <p class="project-links">
+                  <a
+                    href="https://github.com/Seydi89/drift-multi-agent"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >Code repository</a>
                 </p>
               </div>
             </article>
@@ -186,7 +196,7 @@
           <h2 id="industry-title">Industry experience</h2>
 
           <p>
-            My industry experience spans software engineering, quality architecture, technical consulting, engineering management and technical leadership. I have built and supported production systems, designed reusable automation and evaluation infrastructure, improved observability across distributed cloud platforms.  I've led international, distributed teams delivering products across fintech, cybersecurity, blockchain and healthcare.
+            My industry experience includes software engineering, quality architecture, technical consulting, engineering management and technical leadership. I have built and supported production systems, designed reusable automation and evaluation infrastructure, improved observability across distributed cloud platforms.  I've led international, distributed teams delivering products across fintech, cybersecurity, blockchain and healthcare.
           </p>
 
           <a
